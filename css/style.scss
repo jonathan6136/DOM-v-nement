@@ -1,0 +1,32 @@
+body {
+    font-family: sans-serif;
+    padding: 2rem;
+    width: 75vw;
+    margin: auto;
+}
+.box {
+    width: 8rem;
+    height: 8rem;
+    border: 0.2rem solid #333;
+    margin: 2rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+    transition: 0.3s;
+}
+.red-bg {
+    background-color: red;
+    color: white;
+}
+.hidden {
+    display: none;
+}
+input, button {
+    padding: .5rem 1rem;
+    margin: .5rem 0;
+}
+ul {
+    border: 0.0625rem dashed #aaa;
+    padding: 1.25rem;
+}
